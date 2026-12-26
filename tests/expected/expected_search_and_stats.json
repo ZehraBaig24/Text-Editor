@@ -1,0 +1,644 @@
+{
+ "_note": "positions are [line, column], both 1-based. 'overlapping' counts every start index; 'non_overlapping' skips past each match. Case-sensitive unless stated.",
+ "searches": [
+  {
+   "file": "overlap.txt",
+   "query": "aa",
+   "overlapping_count": 5,
+   "non_overlapping_count": 3,
+   "overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "file": "overlap.txt",
+   "query": "aaa",
+   "overlapping_count": 3,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "file": "overlap.txt",
+   "query": "aba",
+   "overlapping_count": 3,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "file": "overlap.txt",
+   "query": "zzz",
+   "overlapping_count": 0,
+   "non_overlapping_count": 0,
+   "overlapping_positions": [],
+   "non_overlapping_positions": []
+  },
+  {
+   "file": "search_edges.txt",
+   "query": "ab",
+   "overlapping_count": 6,
+   "non_overlapping_count": 6,
+   "overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "file": "search_edges.txt",
+   "query": "abab",
+   "overlapping_count": 1,
+   "non_overlapping_count": 1,
+   "overlapping_positions": [
+    [
+     3,
+     1
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "file": "search_edges.txt",
+   "query": "x",
+   "overlapping_count": 2,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "file": "multi_paragraph.txt",
+   "query": "the",
+   "overlapping_count": 7,
+   "non_overlapping_count": 7,
+   "overlapping_positions": [
+    [
+     1,
+     32
+    ],
+    [
+     2,
+     23
+    ],
+    [
+     4,
+     58
+    ],
+    [
+     5,
+     23
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     32
+    ],
+    [
+     2,
+     23
+    ],
+    [
+     4,
+     58
+    ],
+    [
+     5,
+     23
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     12,
+     13
+    ]
+   ]
+  },
+  {
+   "file": "multi_paragraph.txt",
+   "query": "The",
+   "overlapping_count": 5,
+   "non_overlapping_count": 5,
+   "overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     32
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     11,
+     15
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     32
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     11,
+     15
+    ]
+   ]
+  },
+  {
+   "file": "multi_paragraph.txt",
+   "query": "stack",
+   "overlapping_count": 2,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     53
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     53
+    ]
+   ]
+  },
+  {
+   "file": "multi_paragraph.txt",
+   "query": "the the",
+   "overlapping_count": 1,
+   "non_overlapping_count": 1,
+   "overlapping_positions": [
+    [
+     11,
+     19
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     11,
+     19
+    ]
+   ]
+  },
+  {
+   "file": "case_mixed.txt",
+   "query": "apple",
+   "overlapping_count": 2,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "file": "case_mixed.txt",
+   "query": "Apple",
+   "overlapping_count": 2,
+   "non_overlapping_count": 2,
+   "overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "three_lines.txt",
+   "query": " ",
+   "overlapping_count": 3,
+   "non_overlapping_count": 3,
+   "overlapping_positions": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ]
+   ]
+  },
+  {
+   "file": "single_line.txt",
+   "query": "world",
+   "overlapping_count": 1,
+   "non_overlapping_count": 1,
+   "overlapping_positions": [
+    [
+     1,
+     8
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     8
+    ]
+   ]
+  },
+  {
+   "file": "long_line.txt",
+   "query": "Y",
+   "overlapping_count": 1,
+   "non_overlapping_count": 1,
+   "overlapping_positions": [
+    [
+     1,
+     5000
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     1,
+     5000
+    ]
+   ]
+  },
+  {
+   "file": "large_10k_lines.txt",
+   "query": "Line 10000",
+   "overlapping_count": 1,
+   "non_overlapping_count": 1,
+   "overlapping_positions": [
+    [
+     10000,
+     1
+    ]
+   ],
+   "non_overlapping_positions": [
+    [
+     10000,
+     1
+    ]
+   ]
+  },
+  {
+   "file": "large_10k_lines.txt",
+   "query": "fox 96",
+   "overlapping_count": 103,
+   "non_overlapping_count": 103
+  }
+ ],
+ "case_insensitive": [
+  {
+   "file": "case_mixed.txt",
+   "query": "apple",
+   "count": 6
+  }
+ ],
+ "file_stats": {
+  "blank_lines.txt": {
+   "lines": 7,
+   "bytes": 15,
+   "chars_utf8": 15,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "case_mixed.txt": {
+   "lines": 2,
+   "bytes": 40,
+   "chars_utf8": 40,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "crlf.txt": {
+   "lines": 3,
+   "bytes": 32,
+   "chars_utf8": 32,
+   "ends_with_newline": true,
+   "crlf": true
+  },
+  "empty.txt": {
+   "lines": 0,
+   "bytes": 0,
+   "chars_utf8": 0,
+   "ends_with_newline": false,
+   "crlf": false
+  },
+  "large_10k_lines.txt": {
+   "lines": 10000,
+   "bytes": 348961,
+   "chars_utf8": 348961,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "large_one_line_200k.txt": {
+   "lines": 1,
+   "bytes": 200001,
+   "chars_utf8": 200001,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "long_line.txt": {
+   "lines": 2,
+   "bytes": 5007,
+   "chars_utf8": 5007,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "multi_paragraph.txt": {
+   "lines": 12,
+   "bytes": 461,
+   "chars_utf8": 461,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "no_trailing_newline.txt": {
+   "lines": 3,
+   "bytes": 16,
+   "chars_utf8": 16,
+   "ends_with_newline": false,
+   "crlf": false
+  },
+  "overlap.txt": {
+   "lines": 3,
+   "bytes": 18,
+   "chars_utf8": 18,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "search_edges.txt": {
+   "lines": 4,
+   "bytes": 19,
+   "chars_utf8": 19,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "single_line.txt": {
+   "lines": 1,
+   "bytes": 13,
+   "chars_utf8": 13,
+   "ends_with_newline": false,
+   "crlf": false
+  },
+  "special_chars.txt": {
+   "lines": 3,
+   "bytes": 105,
+   "chars_utf8": 105,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "three_lines.txt": {
+   "lines": 3,
+   "bytes": 34,
+   "chars_utf8": 34,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "unicode.txt": {
+   "lines": 2,
+   "bytes": 44,
+   "chars_utf8": 31,
+   "ends_with_newline": true,
+   "crlf": false
+  },
+  "whitespace.txt": {
+   "lines": 3,
+   "bytes": 53,
+   "chars_utf8": 53,
+   "ends_with_newline": true,
+   "crlf": false
+  }
+ }
+}

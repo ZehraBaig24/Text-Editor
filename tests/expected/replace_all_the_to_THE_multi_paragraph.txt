@@ -1,0 +1,12 @@
+The quick brown fox jumps over THE lazy dog.
+The dog did not mind; THE fox was quick.
+
+Data structures organise data. The right structure makes THE
+algorithm simple, and THE wrong one makes it slow.
+
+A stack is last-in, first-out. A queue is first-in, first-out.
+The undo feature of an editor is a classic use of a stack.
+
+Gap buffers, ropes, and linked lists of lines are all used by
+real editors. The THE THE repeated word is deliberate.
+Final line: THE end.
