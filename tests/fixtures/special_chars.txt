@@ -1,0 +1,3 @@
+Symbols: !@#$%^&*()_+-={}[]|\:";'<>?,./~`
+Percent %s %d %n and braces {0} {}
+Quote "inside" and 'single'
