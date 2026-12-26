@@ -1,0 +1,27 @@
+Data Structures and Algorithms
+
+A data structure organizes and stores information so that operations such
+as searching, inserting, deleting, and updating can be performed efficiently.
+Common structures include arrays, linked lists, stacks, queues, trees,
+graphs, and hash tables. Each structure has strengths and weaknesses
+depending on the operations required.
+
+An algorithm is a finite sequence of instructions used to solve a problem.
+Algorithm analysis estimates the resources required for execution,
+especially time and memory. Big-O notation describes how an algorithm's
+running time or memory usage grows as the input size increases.
+
+Linear structures store elements in a sequence. Arrays provide constant-time
+access by index, while linked lists make insertion and deletion easier
+when the location is known. Stacks follow the last-in, first-out principle,
+and queues follow the first-in, first-out principle.
+
+Nonlinear structures represent relationships with more than one linear order.
+Binary search trees support fast searching when balanced. Graphs model
+connections such as roads or communication networks. Hash tables provide
+average constant-time lookup by mapping keys to storage positions.
+
+Choosing the right data structure and algorithm requires understanding
+both correctness and efficiency. Factors include input size, update
+frequency, search frequency, memory constraints, and whether worst-case
+or average-case performance matters.

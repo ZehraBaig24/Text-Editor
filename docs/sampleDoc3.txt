@@ -1,0 +1,26 @@
+Computer Engineering Fields
+
+Computer engineering combines electrical engineering and computer science
+to design hardware, software, and systems. The field studies how instructions
+execute at low levels and how complete products coordinate components,
+users, networks, and software.
+
+Computer architecture and embedded systems study processors, memory, buses,
+controllers, and specialized chips. Engineers in this area design efficient
+instruction sets and hardware used in automobiles, medical devices,
+consumer electronics, and industrial equipment.
+
+VLSI and semiconductor engineering cover the design and fabrication of
+integrated circuits. Engineers develop digital logic, verify circuit
+behavior, and reduce power consumption while improving speed and
+manufacturing yield.
+
+Computer networks and cybersecurity address communication and trust.
+Network engineers design reliable and scalable data transmission. Security
+engineers protect systems from unauthorized access, data loss, attacks,
+and software vulnerabilities.
+
+Artificial intelligence and data engineering build systems that learn
+patterns and process large information collections. Robotics combines
+computing with mechanics and sensors. Software engineering turns
+requirements into dependable applications and services.
